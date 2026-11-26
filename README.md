@@ -42,7 +42,7 @@ construction:
 
 ```
 pip install matplotlib numpy
-python cantor_set.py
+python cantor.py
 python sierpinski.py
 ```
 
