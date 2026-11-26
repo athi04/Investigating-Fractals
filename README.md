@@ -11,7 +11,7 @@ Julia and Mandelbrot sets.
 
 | File | What it does |
 | --- | --- |
-| `cantor_set.py` | Draws the **Cantor set** by recursively removing the middle third of each interval and plotting successive layers. |
+| `cantor.py` | Draws the **Cantor set** by recursively removing the middle third of each interval and plotting successive layers. |
 | `sierpinski.py` | Draws the **Sierpinski gasket** by recursively subdividing a triangle into its three corner sub-triangles. Exports high-resolution PNG and SVG. |
 | `julia.html` | **Interactive Julia set explorer.** Renders the filled Julia set for a chosen complex parameter *c*, computed in the browser. |
 | `mandelbrot.html` | **Interactive Mandelbrot set explorer.** Renders the Mandelbrot set with zoom, computed in the browser. |
